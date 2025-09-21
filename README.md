@@ -1,0 +1,23 @@
+# Ahorcado
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego del Ahorcado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Juego del Ahorcado 🤯</h1>
+        <div id="game-container">
+            <canvas id="hangman-canvas" width="200" height="250"></canvas>
+            <div id="word-display"></div>
+            <div id="message"></div>
+            <div id="keyboard"></div>
+            <button id="new-game-btn">Nuevo Juego</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
